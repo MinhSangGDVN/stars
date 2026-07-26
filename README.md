@@ -3,13 +3,13 @@ an empty repository still receives stars?
 
 ---
 ## ENGLISH 🇺🇸
-...on a journey to conquer as many Github Achievements as possible lol, please help?
+...just on a journey to conquer as many Github Achievements as possible lol, since you're already here then pls give it a star =)))
 
 This is a completely empty repository. No code, no features, no AI. Its sole purpose is to answer the question: How many Stars can the power of the community generate for something worthless?
 
 ---
 ## TIẾNG VIỆT 🇻🇳
-...trên hành trình chinh phục càng nhiều Thành Tựu Github càng tốt lol thả star đi =)))
+...trên hành trình chinh phục càng nhiều Thành Tựu Github càng tốt lol mà đang ở đây r thì thả star đi =)))
 
 Đây là một repository trống. Không code, không tính năng, không AI. Mục đích duy nhất của nó là trả lời câu hỏi: Liệu cộng đồng có thể tạo ra bao nhiêu stars cho một thứ vô giá trị?
 
