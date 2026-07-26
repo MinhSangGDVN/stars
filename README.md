@@ -15,3 +15,11 @@ This is a completely empty repository. No code, no features, no AI. Its sole pur
 
 > [!NOTE]
 > For any questions, please join Discord: [https://discord.gg/fv2RBWrqSt](https://discord.gg/fv2RBWrqSt)
+
+---
+
+**List of people who gave stars / Danh sách những người đã cho star:**
+
+*(update later / sẽ cập nhật sau)*
+
+don't hesitate any longer, star it now! <3
