@@ -11,7 +11,7 @@ This is a completely empty repository. No code, no features, no AI. Its sole pur
 ## TIẾNG VIỆT 🇻🇳
 ...trên hành trình chinh phục càng nhiều Thành Tựu Github càng tốt lol mà đang ở đây r thì thả star đi =)))
 
-Đây là một repository trống. Không code, không tính năng, không AI. Mục đích duy nhất của nó là trả lời câu hỏi: Liệu cộng đồng có thể tạo ra bao nhiêu stars cho một thứ vô giá trị?
+Đây là một kho lưu trữ hoàn toàn trống. Không code, không tính năng, không AI. Mục đích duy nhất của nó là trả lời câu hỏi: Liệu cộng đồng có thể tạo ra bao nhiêu stars cho một thứ vô giá trị?
 
 > [!NOTE]
 > For any questions, please join Discord: [https://discord.gg/fv2RBWrqSt](https://discord.gg/fv2RBWrqSt)
